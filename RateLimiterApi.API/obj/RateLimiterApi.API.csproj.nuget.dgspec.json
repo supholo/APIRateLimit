@@ -1,0 +1,214 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.API/RateLimiterApi.API.csproj": {}
+  },
+  "projects": {
+    "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.API/RateLimiterApi.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.API/RateLimiterApi.API.csproj",
+        "projectName": "RateLimiterApi.API",
+        "projectPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.API/RateLimiterApi.API.csproj",
+        "packagesPath": "/Users/supholokar/.nuget/packages/",
+        "outputPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/supholokar/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/sdk/7.0.317/Sdks/Microsoft.NET.Sdk.Web/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/RateLimiterApi.core.csproj": {
+                "projectPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/RateLimiterApi.core.csproj"
+              },
+              "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.Infrastructure/RateLimiterApi.Infrastructure.csproj": {
+                "projectPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.Infrastructure/RateLimiterApi.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.1, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[11.12.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[10.0.3, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[10.1.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/RateLimiterApi.core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/RateLimiterApi.core.csproj",
+        "projectName": "RateLimiterApi.core",
+        "projectPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/RateLimiterApi.core.csproj",
+        "packagesPath": "/Users/supholokar/.nuget/packages/",
+        "outputPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/supholokar/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.Infrastructure/RateLimiterApi.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.Infrastructure/RateLimiterApi.Infrastructure.csproj",
+        "projectName": "RateLimiterApi.Infrastructure",
+        "projectPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.Infrastructure/RateLimiterApi.Infrastructure.csproj",
+        "packagesPath": "/Users/supholokar/.nuget/packages/",
+        "outputPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/supholokar/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/RateLimiterApi.core.csproj": {
+                "projectPath": "/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/RateLimiterApi.core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.3, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.3, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[10.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

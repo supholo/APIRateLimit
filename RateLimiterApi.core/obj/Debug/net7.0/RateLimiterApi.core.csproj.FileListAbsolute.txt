@@ -1,0 +1,12 @@
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/bin/Debug/net7.0/RateLimiterApi.core.deps.json
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/bin/Debug/net7.0/RateLimiterApi.core.dll
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/bin/Debug/net7.0/RateLimiterApi.core.pdb
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/RateLimiterApi.core.csproj.AssemblyReference.cache
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/RateLimiterApi.core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/RateLimiterApi.core.AssemblyInfoInputs.cache
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/RateLimiterApi.core.AssemblyInfo.cs
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/RateLimiterApi.core.csproj.CoreCompileInputs.cache
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/RateLimiterApi.core.dll
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/refint/RateLimiterApi.core.dll
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/RateLimiterApi.core.pdb
+/Users/supholokar/Documents/Test/RateLimiterAPI/RateLimiterApi.core/obj/Debug/net7.0/ref/RateLimiterApi.core.dll

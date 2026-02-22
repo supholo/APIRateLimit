@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/RateLimiterApi.API.props" />
+</Project>

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "kPqqnUnBanWmZRlOg1pl+Rb4I3dcvRpI7inQBaUUeRY=",
+  "Source": "RateLimiterApi.API",
+  "BasePath": "_content/RateLimiterApi.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
